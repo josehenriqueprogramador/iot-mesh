@@ -1,0 +1,6 @@
+.pio/
+.vscode/
+.env
+secrets.h
+*.pyc
+__pycache__/
